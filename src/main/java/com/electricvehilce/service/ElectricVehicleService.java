@@ -1,6 +1,9 @@
 package com.electricvehilce.service;
 
-import org.hibernate.query.Page;
+
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.PageRequest;
+import org.springframework.data.domain.Pageable;
 import org.springframework.stereotype.Service;
 
 import com.electricvehilce.model.ElectricVehicle;
